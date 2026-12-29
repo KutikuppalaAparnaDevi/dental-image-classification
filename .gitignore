@@ -1,18 +1,16 @@
-# Ignore zip file
-Deep-Learning-Model-for-Dental-Image-Classification-main.zip
-*.zip
-
-# Ignore large model files
+# Ignore large model files (GitHub has 100MB limit)
 *.h5
 *.keras
 *.pkl
 *.sqlite3
 history.db
 
-# Python
+# Python files
 __pycache__/
 *.py[cod]
 *$py.class
+
+# Environments
 .venv/
 venv/
 ENV/
